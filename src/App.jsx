@@ -154,7 +154,6 @@ const sportsChannels = [
   { id:'sports-willow-hd', name:'Willow HD', group:'Sports', country:'Global', logo:'WIL', url:'https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8', color:'linear-gradient(135deg,#15803d,#0f766e)' },
   { id:'sports-bein-xtra', name:'beIN Sports Xtra', group:'Sports', country:'Global', logo:'BEIN+', url:'https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8', color:'linear-gradient(135deg,#7c2d12,#ea580c)' },
   { id:'sports-ptv-sports-hd', name:'PTV Sports HD', group:'Sports', country:'Pakistan', logo:'PTV', url:'https://flussonic.defineatoz.com/PTV/index.m3u8', color:'linear-gradient(135deg,#15803d,#0f766e)' },
-  { id:'sports-sdmedia', name:'SD Media Sports', group:'Sports', country:'India', logo:'SDM', url:'https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8', color:'linear-gradient(135deg,#0f766e,#22c55e)' },
   { id:'sports-pishow-1161', name:'Sports Channel (PiShow 1161)', group:'Sports', country:'Global', logo:'1161', url:'https://cdn.pishow.tv/ott/live/1161/master.m3u8', color:'linear-gradient(135deg,#ea580c,#dc2626)' },
   { id:'sports-a026', name:'Sports Channel A026', group:'Sports', country:'Global', logo:'A026', url:'http://103.151.60.162:2122/play/a026/index.m3u8?hls', color:'linear-gradient(135deg,#334155,#2563eb)' },
   { id:'sports-a027', name:'Sports Channel A027', group:'Sports', country:'Global', logo:'A027', url:'http://103.151.60.162:2122/play/a027/index.m3u8?hls', color:'linear-gradient(135deg,#334155,#2563eb)' },
